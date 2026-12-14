@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Field archery scorecard for NFAS rounds: big buttons, arrow photos, results and rankings. Works without signal.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAYFBMVEUiKB//awD/aQD8l01UWlWVl5H/agD/bACEQQr+t4TKzMphNA3/AAC+wb8+S0n/y6a5kXL+aQD8/PsNFxABBwH+cgkAAABSWFMaIxuEiYX/sn3+XQC4u7j/VQD/0rLp6+rlGVNnAAAAIHRSTlP/HG7////Dnf////8D//////7/////AP///////wP//1vlqMgAAAHdSURBVHjalVbtdoMgDI2K2tptHYZvdb7/Wy6A7bHqUcgPUbiXXEIMgFJqUqpoG35qTVsEoALffJVc8guTvPzyDKBH2V7CA6UtCQyTKngS3jsp1ART0STiidEUE6gyGU+MUkFxNDAEOxop4MCBlC6YPBgqYRd/6fq3uR2lgW3PX/9hf9vxDaHqd1adEeL0o9UIgNqOB05gh//WKDCYQP29Y8AWbz1cGADjW7RbBmz0a2EQdT33/VxrRCP0Zh0rwoIXen6tdw6f/u2I4AVZYYxdh8gaI+yHqDdBUneHcdgHagkRTYEdtXJHcEEQBgGjQSHQBArFzPe5LcE7GCmUHsNeYWX+i17GlYs1wUYHI+HhdgNijNGF3RMGF4dqaiiuD9/3oKjSZx2nccMn4R6cmzkIo86KZoQgZjZB6H3YewCEKOzGK/0r+S2Kid3ujPCofn4qLk8Ja0mCMeaT4VLSsmjUmvDyfNFLWMMedaAZXoU1bpxgAcGWnTvduJAaJKjrLSSlRnDhM7qGxOTjz4Vh57T0Hl4FY667pB9oVWA0S/lF3f2F90tOKALDIOvFgUgtM49lucmFbLj3fV6prGi2y2K8LvfymVDusw+U7CMr+1DMPnazD/bsq0P+5STz+vMPiTSfPpXi06oAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Archery">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Archery Scorecard</title>
+<style>
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--vh:1vh;--bg:#f4f1e8;--card:#fff;--ink:#111a12;--mute:#4c594d;--line:#c9c4b2;--accent:#14532d;--on:#fff;
+--inner:#6d28d9;--kill:#166534;--wound:#b45309;--miss:#3f4a56;--bad:#b91c1c;--warn:#fff4cc;--r:18px}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1410;--card:#1b231c;--ink:#f3f6ef;--mute:#b3beb2;--line:#3a463b;--accent:#1d7a44;--warn:#43380c}}
+[data-theme=classic]{--bg:#f4f1e8;--card:#fff;--ink:#111a12;--mute:#4c594d;--line:#c9c4b2;--accent:#14532d;--on:#fff;--inner:#6d28d9;--kill:#166534;--wound:#b45309;--miss:#3f4a56;--warn:#fff4cc;--r:18px}
+[data-theme=blaze]{--bg:#fff;--card:#fff;--ink:#000;--mute:#262626;--line:#000;--accent:#ff6a00;--on:#000;--inner:#6200b3;--kill:#00662f;--wound:#a63d00;--miss:#1f1f1f;--warn:#ffe600;--r:8px}
+[data-theme=night]{--bg:#05070a;--card:#121926;--ink:#fff;--mute:#c3cede;--line:#4a5a78;--accent:#ffd60a;--on:#000;--inner:#7c3aed;--kill:#047857;--wound:#c2410c;--miss:#475569;--warn:#3d3500;--r:16px}
+[data-theme=ocean]{--bg:#d9efff;--card:#fff;--ink:#062045;--mute:#24456e;--line:#4d9de0;--accent:#0050c8;--on:#fff;--inner:#7a1fa2;--kill:#00695c;--wound:#b0410e;--miss:#27496d;--warn:#fff0b8;--r:34px}
+[data-theme=blaze] .score button,[data-theme=blaze] .window{border:4px solid #000}
+.swatch{background:var(--bg);color:var(--ink);border:3px solid var(--line);border-radius:var(--r);padding:12px;font-weight:800}
+.swatch .mini{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}.swatch .mini span{color:#fff;border-radius:calc(var(--r)/2);padding:12px 0;text-align:center}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:32px;background:var(--card);flex:none}
+.avatar.big{width:150px;height:150px;font-size:70px;margin:0 auto}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;touch-action:manipulation}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:520px;margin:0 auto;min-height:calc(var(--vh)*100);display:flex;flex-direction:column;padding:var(--sat) 12px calc(16px + var(--sab))}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;padding:8px 0}nav button{min-height:62px;flex-direction:column;gap:0;font-size:11px;padding:4px 0;border-radius:14px;letter-spacing:-.2px}nav button i{font-style:normal;font-size:22px;line-height:1.2}
+button,.btn{font:inherit;font-weight:800;border:3px solid transparent;border-radius:var(--r);min-height:68px;padding:10px 14px;background:var(--card);color:var(--ink);border-color:var(--line);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;width:100%;user-select:none}
+button:active,.btn:active{transform:scale(.97);filter:brightness(.9)}
+button:focus-visible,.btn:focus-within,input:focus-visible{outline:4px solid #f59e0b;outline-offset:2px}
+button:disabled{opacity:.35}
+.on,.primary{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.primary{min-height:84px;font-size:23px}
+h2{margin:16px 0 8px;font-size:16px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+textarea{width:100%;min-height:200px;font:inherit;padding:12px;border-radius:16px;border:3px solid var(--line);background:var(--card);color:var(--ink)}
+a.btn{text-decoration:none}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px}
+input[type=text],input[type=date],input[type=url],input[type=email],input[type=number]{width:100%;min-height:68px;font:inherit;font-size:22px;padding:10px 16px;border-radius:16px;border:3px solid var(--line);background:var(--card);color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.step{display:grid;grid-template-columns:90px 1fr 90px;gap:8px;align-items:center;text-align:center}
+.step b{font-size:44px}.step button{font-size:36px;min-height:80px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:2px 4px}
+.head b{font-size:24px}
+.window{background:var(--card);border:4px solid var(--ink);border-radius:22px;padding:12px;text-align:center;margin:8px 0}
+.score+.foot button{min-height:64px}
+.window.live .big{font-size:60px}.window.live .dots{margin-top:6px}
+.window .big{font-size:84px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.peg{display:inline-block;font-weight:900;font-size:24px;padding:6px 18px;border-radius:12px;border:3px solid var(--ink)}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.dots span{flex:1;border:2px solid var(--line);border-radius:10px;padding:4px;font-weight:700;font-size:15px}
+.dots span.cur{border-color:var(--ink);border-width:4px}
+.score button{min-height:76px;font-size:27px;justify-content:space-between;padding:0 24px;color:#fff;border:0}
+.score button b{font-size:40px}
+.i{background:var(--inner)}.k{background:var(--kill)}.w{background:var(--wound)}.m{background:var(--miss)}
+.foot{margin-top:auto;padding-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{background:var(--warn);border-radius:14px;padding:12px 14px;margin:8px 0;font-size:17px}
+.err{background:var(--bad);color:#fff}
+.foot.three{grid-template-columns:1fr 1fr 1fr}.foot.three button{flex-direction:column;gap:0;font-size:15px;padding:6px}
+.mapbox{overflow:auto;max-height:calc(var(--vh)*62);border:3px solid var(--ink);border-radius:14px;background:#fff;-webkit-overflow-scrolling:touch}.mapbox img{display:block;max-width:none}
+.pegrow{display:flex;gap:10px;padding:8px;border-bottom:1px solid var(--line)}.pegrow.cur{background:var(--warn);font-weight:800;border-radius:10px}
+.mapline{min-height:50px;font-size:17px;padding:4px 10px;line-height:1.15;margin-top:4px}.window.live{padding:8px;margin:6px 0}.score.stack{gap:8px}.score button{min-height:72px}
+.crop{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:14px;background:#fff}
+.mark{position:relative;width:max-content;min-width:100%}.dot{position:absolute;transform:translate(-50%,-50%);min-width:24px;height:24px;padding:0 4px;border-radius:12px;color:#fff;font:800 12px/20px system-ui;text-align:center;border:2px solid #fff;pointer-events:none}
+.preview{width:100%;max-height:calc(var(--vh)*52);object-fit:contain;background:#000;border-radius:18px}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:var(--card);border-radius:14px;padding:10px;text-align:center;border:2px solid var(--line)}
+.tile b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.tile span{font-size:14px;color:var(--mute)}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:12px;justify-content:stretch;text-align:left;padding:8px 14px 8px 8px;min-height:82px}
+.row img,.row .nop{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--bg);color:var(--ink);border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;text-align:center;flex:none;font-size:12px}
+.row small,.rnd small{display:block;font-weight:500;color:var(--mute);font-size:15px}
+.row .pts{font-size:32px}
+.rnd{justify-content:space-between;text-align:left;min-height:92px}
+.sheet{background:#fff;color:#111;border-radius:14px;padding:14px;font-size:16px;border:2px solid var(--line)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:#fff;color:#111}
+td,th{border:1px solid #999;padding:7px 5px;text-align:center}
+/* ---- Phone Mode (a drawn phone around the same page) ---- */
+#viewbar{display:none}
+#viewbar:not([hidden]){display:flex;position:sticky;top:0;z-index:60;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 10px;background:#20242a;color:#fff;font:600 14px system-ui,sans-serif}
+#viewbar button,#viewbar select{width:auto;flex:none;display:inline-flex;min-height:34px;height:34px;border-radius:8px;border:1px solid #6b7480;background:#2f353d;color:#fff;font:600 14px system-ui,sans-serif;padding:0 10px;gap:0}#viewbar button:active{transform:none;filter:none}#viewbar span{flex:none}
+#viewbar button.on{background:#ffd60a;color:#000;border-color:#ffd60a}#viewbar select{max-width:230px}
+#viewbar .pm{display:none}body.phone #viewbar .pm{display:inline-flex;align-items:center;gap:6px}
+#stage,#sizer,#device,#glass,#screen,#vp{display:contents}
+#speaker,#sbar,#cut,#homeind,#hwbtn{display:none}
+body.phone{background:#15181c;overflow:hidden;height:100vh;display:flex;flex-direction:column}
+body.phone #viewbar{flex:none;position:static}
+body.phone #stage{display:flex;flex:1;min-height:0;overflow:auto;justify-content:safe center;align-items:safe center}
+body.phone #sizer{display:block;position:relative;flex:none;margin:14px}
+body.phone #device{display:block;position:absolute;left:0;top:0;transform-origin:0 0;background:linear-gradient(145deg,#4a4e55,#0c0d0f 60%,#33363b);box-shadow:0 18px 50px rgba(0,0,0,.6),inset 0 0 0 2px #5a5f66}
+body.phone #glass{display:block;position:absolute;overflow:hidden;background:#000}
+body.phone #screen{display:block;position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;transform:translateZ(0);scrollbar-width:none;background:var(--bg);color:var(--ink)}
+body.phone #screen::-webkit-scrollbar{display:none}
+body.phone #vp{display:block;container:vp/inline-size;min-height:100%}
+body.phone #sbar{display:flex;position:absolute;top:0;left:0;right:0;z-index:8;pointer-events:none;align-items:flex-start;justify-content:space-between;height:var(--sat);padding:calc(var(--sbc) - 10px) 26px 0;font:600 15px/20px system-ui,sans-serif;color:var(--ink);background:color-mix(in srgb,var(--bg) 88%,transparent)}
+body.phone #sbar svg{vertical-align:middle;fill:currentColor}
+body.phone #sbar .ic{display:flex;gap:5px;align-items:center;height:20px}
+body.phone #cut{display:block;position:absolute;z-index:9;background:#000;pointer-events:none}
+body.phone #cut.island{top:11px;left:50%;width:122px;height:36px;margin-left:-61px;border-radius:20px}
+body.phone #cut.notch{top:0;left:29.5%;width:41%;height:31px;border-radius:0 0 20px 20px}
+body.phone #cut.punch{top:12px;left:50%;width:13px;height:13px;margin-left:-6.5px;border-radius:50%}
+body.phone #cut.home{display:none}
+body.phone #homeind{display:block;position:absolute;z-index:9;bottom:8px;left:50%;pointer-events:none;background:var(--ink);opacity:.8;border-radius:3px;width:134px;height:5px;margin-left:-67px}
+body.phone #homeind.and{width:100px;height:4px;margin-left:-50px}
+body.phone #homeind.home{display:none}
+body.phone #speaker{display:none;position:absolute;left:50%;top:50px;width:60px;height:7px;margin-left:-30px;border-radius:4px;background:#050607}
+body.phone #hwbtn{display:none;position:absolute;left:50%;bottom:20px;width:60px;height:60px;margin-left:-30px;border-radius:50%;border:3px solid #3a3d42;background:#0c0d0f}
+body.phone.se #speaker,body.phone.se #hwbtn{display:block}
+
+/* short screens: keep Undo and End round in view while scoring */
+@media (max-height:780px){body:not(.phone) nav{padding:5px 0}body:not(.phone) nav button{min-height:54px}body:not(.phone) .score.stack{gap:6px}body:not(.phone) .score button{min-height:60px;font-size:25px}body:not(.phone) .window.live{padding:5px;margin:4px 0}body:not(.phone) .window.live .big{font-size:46px}body:not(.phone) .mapline{min-height:46px}body:not(.phone) .score+.foot{padding-top:8px}body:not(.phone) .score+.foot button{min-height:56px}}
+body.phone.short nav{padding:5px 0}body.phone.short nav button{min-height:54px}body.phone.short .score.stack{gap:6px}body.phone.short .score button{min-height:60px;font-size:25px}body.phone.short .window.live{padding:5px;margin:4px 0}body.phone.short .window.live .big{font-size:46px}body.phone.short .mapline{min-height:46px}body.phone.short .score+.foot{padding-top:8px}body.phone.short .score+.foot button{min-height:56px}
+.help{margin-bottom:8px;padding:0}.help summary{min-height:64px;display:flex;align-items:center;padding:0 14px;font-weight:800;font-size:19px;cursor:pointer}.help ul{margin:0;padding:0 16px 12px 34px}.help li{margin-bottom:8px}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<div id="viewbar" hidden><span>View:</span><button id="vNormal" class="on">Normal view</button><button id="vPhone">Phone Mode</button>
+<span class="pm"><select id="vModel" aria-label="Phone model"></select><button id="zOut" aria-label="Zoom out">−</button><button id="zFit" class="on">Fit</button><button id="zIn" aria-label="Zoom in">+</button><span id="zPct">100%</span></span></div>
+<div id="stage"><div id="sizer"><div id="device"><div id="speaker"></div><div id="glass"><div id="screen"><div id="vp">
+<div class="wrap">
+<nav><button id="mHome"><i>🏠</i>HOME</button><button id="mShoot"><i>🏹</i>SHOOT</button><button id="mRes"><i>📋</i>RESULTS</button><button id="mRank"><i>🏆</i>RANKING</button><button id="mClubs"><i>🌳</i>CLUBS</button><button id="mHelp"><i>❓</i>HELP</button></nav>
+<div id="warn"></div>
+<main id="app" style="flex:1;display:flex;flex-direction:column">Loading…</main>
+<footer style="padding-top:12px"></footer>
+</div>
+</div></div><div id="sbar"></div><div id="cut"></div><div id="homeind"></div></div><div id="hwbtn"></div></div></div></div>
+<script>
+
+/* Phone Mode: draws a phone around the page. Same page, only CSS classes change, so nothing typed or shown is lost. */
+(function(){
+const $=id=>document.getElementById(id), B=document.body;
+// name, width, height (points), top style, safe top, safe bottom, family, screen corner radius, status-bar centre line
+const M=[["iPhone 14 Pro",393,852,"island",59,34,"ios",55,29],["iPhone 17",402,874,"island",62,34,"ios",57,30],["iPhone 17 Pro Max",440,956,"island",62,34,"ios",57,30],["iPhone 16 Plus",430,932,"island",59,34,"ios",55,29],["iPhone 17e",390,844,"notch",47,34,"ios",47,24],["iPhone 11",414,896,"notch",48,34,"ios",40,24],["iPhone 13 mini",375,812,"notch",50,34,"ios",44,25],["iPhone SE",375,667,"home",20,0,"ios",0,10],["Samsung Galaxy S26",360,780,"punch",36,24,"and",28,18],["Samsung large (approx.)",384,832,"punch",36,24,"and",28,18],["Google Pixel 10 (approx.)",412,923,"punch",40,24,"and",30,20]];
+const Z=[50,60,75,90,100,110,125,150,175,200];
+const real=(matchMedia("(pointer:coarse)").matches&&Math.min(screen.width,screen.height)<=600)||matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+let mi=0,zi=-1;
+try{const k=localStorage.getItem("asc-phone");if(k!=null&&M[+k])mi=+k}catch(e){}
+window.getY=()=>B.classList.contains("phone")?$("screen").scrollTop:window.scrollY;
+window.setY=y=>{if(B.classList.contains("phone"))$("screen").scrollTop=y;else window.scrollTo(0,y)};
+if(real)return;
+$("viewbar").hidden=false;
+M.forEach((m,i)=>{const o=document.createElement("option");o.value=i;o.textContent=m[0]+" ("+m[1]+"×"+m[2]+")";$("vModel").appendChild(o)});
+$("vModel").value=mi;
+const ICON='<svg width="17" height="12" viewBox="0 0 17 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.7" y="5.5" width="3" height="6.5" rx="1"/><rect x="9.4" y="3" width="3" height="9" rx="1"/><rect x="14" y="0" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1-1.1C13.100 1.700 10.700.6 8 .6S2.900 1.700 1 3.500l1 1.100c1.600-1.500 3.700-2.400 6-2.400zm0 3.500c1.400 0 2.700.5 3.700 1.400l1-1.100C11.500 4.800 9.800 4.100 8 4.100S4.500 4.800 3.300 6l1 1.100c1-.9 2.300-1.400 3.700-1.400zM8 9.200l1.800-1.900a3.600 3.600 0 0 0-3.600 0z"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.500" fill="none" stroke="currentColor" opacity=".5"/><rect x="2" y="2" width="20" height="9" rx="2"/><rect x="25" y="4.500" width="1.800" height="4" rx=".9" opacity=".5"/></svg>';
+function clock(m){const d=new Date();return m[6]==="and"?String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"):((d.getHours()%12)||12)+":"+String(d.getMinutes()).padStart(2,"0")}
+function bar(m){$("sbar").innerHTML='<span>'+clock(m)+'</span><span class="ic">'+ICON+'</span>'}
+function size(){
+ const m=M[mi],W=m[1],H=m[2],se=m[3]==="home",side=se?18:12,top=se?96:12,bot=se?96:12;
+ const dw=W+2*side,dh=H+top+bot;
+ B.classList.toggle("se",se);B.classList.toggle("short",H<=780);
+ const d=$("device"),g=$("glass");
+ d.style.width=dw+"px";d.style.height=dh+"px";d.style.borderRadius=(se?46:m[7]+12)+"px";
+ g.style.cssText="left:"+side+"px;top:"+top+"px;width:"+W+"px;height:"+H+"px;border-radius:"+m[7]+"px;--sat:"+m[4]+"px;--sab:"+m[5]+"px;--sbc:"+m[8]+"px;--vh:"+(H/100)+"px";
+ $("cut").className=m[3];$("homeind").className=m[6]==="and"?"and":se?"home":"";
+ bar(m);
+ const vb=$("viewbar").offsetHeight;
+ const fit=Math.min(1,(innerHeight-vb-28-28)/dh,(innerWidth-24-28)/dw);
+ const s=zi<0?fit:Z[zi]/100;
+ d.style.transform="scale("+s+")";
+ $("sizer").style.width=dw*s+"px";$("sizer").style.height=dh*s+"px";
+ $("zPct").textContent=Math.round(s*100)+"%";
+ $("zFit").classList.toggle("on",zi<0);
+}
+function setView(on){
+ const y=getY();
+ B.classList.toggle("phone",on);
+ $("vPhone").classList.toggle("on",on);$("vNormal").classList.toggle("on",!on);
+ if(on)size();
+ else{["device","glass","sizer"].forEach(i=>$(i).removeAttribute("style"));B.classList.remove("se","short")}
+ setY(y);
+}
+$("vNormal").onclick=()=>setView(false);
+$("vPhone").onclick=()=>setView(true);
+$("vModel").onchange=()=>{mi=+$("vModel").value;try{localStorage.setItem("asc-phone",mi)}catch(e){}if(B.classList.contains("phone")){const y=getY();size();setY(y)}};
+function cur(){const t=$("zPct").textContent;return parseInt(t)}
+$("zFit").onclick=()=>{zi=-1;size()};
+$("zIn").onclick=()=>{const c=cur();zi=Z.findIndex(z=>z>c+0.5);if(zi<0)zi=Z.length-1;size()};
+$("zOut").onclick=()=>{const c=cur();let k=-1;Z.forEach((z,i)=>{if(z<c-0.5)k=i});zi=k<0?0:k;size()};
+addEventListener("resize",()=>{if(B.classList.contains("phone"))size()});
+setInterval(()=>{if(B.classList.contains("phone"))bar(M[mi])},20000);
+})();
+
+</script>
+<script src="app1.js"></script>
+<script src="app2.js"></script>
+<script src="app3.js"></script>
+
+</body>
+</html>
