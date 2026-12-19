@@ -1,4 +1,4 @@
-const VERSION="v3.9 “Ashcombe”", VDATE="13 December 2026";
+const VERSION="v3.10 alpha “Ashcombe”", VDATE="19 December 2026";
 
 /* ---------- test log (kept on this phone, sent nowhere) ---------- */
 let LOG=[];try{LOG=JSON.parse(localStorage.getItem("asc-log")||"[]");if(!Array.isArray(LOG))LOG=[]}catch(e){LOG=[]}
