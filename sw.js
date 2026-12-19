@@ -1,7 +1,7 @@
 /* Offline copy of the app. The cache name carries the version, so each release replaces the old copy. */
-const CACHE="asc-3.9";
+const CACHE="asc-3.10-alpha";
 const PDF_MAKER="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
-const FILES=["./", "index.html", "manifest.webmanifest", "app1.js", "app2.js", "app3.js"];
+const FILES=["./", "index.html", "manifest.webmanifest", "app1.js", "app2.js", "app3.js", "designed-by-claude.css", "designed-by-claude.js"];
 self.addEventListener("install",e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);
   await Promise.all(FILES.map(async f=>{const r=await fetch(new Request(f,{cache:"reload"}));if(!r.ok)throw new Error(f+" "+r.status);await c.put(f==="./"?"index.html":f,r)}));
